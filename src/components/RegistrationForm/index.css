@@ -1,0 +1,88 @@
+/* Write your CSS code here */
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.form-container,
+.success-container {
+  width: 90%;
+  max-width: 400px;
+  padding: 32px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  border-radius: 8px;
+}
+
+.heading {
+  text-align: center;
+  color: #ea580c;
+  font-family: Roboto;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-label {
+  color: #475569;
+  font-family: Roboto;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.input-field {
+  height: 36px;
+  padding: 8px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  outline: none;
+  font-family: Roboto;
+}
+
+.error-input {
+  background-color: #fef2f4;
+  border: 1px solid #ff0b37;
+}
+
+.error-message {
+  color: #ff0b37;
+  font-family: Roboto;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #ea580c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: Roboto;
+  cursor: pointer;
+  outline: none;
+}
+
+.success-container {
+  text-align: center;
+}
+
+.success-image {
+  width: 64px;
+  margin-bottom: 16px;
+}
+
+.success-text {
+  font-family: Roboto;
+  color: #475569;
+  margin-bottom: 16px;
+}
